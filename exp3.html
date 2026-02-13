@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive DOM & jQuery Demo</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f6f9;
+        }
+        #box {
+            width: 250px;
+            height: 120px;
+            background: lightblue;
+            margin: 20px auto;
+            line-height: 120px;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+        button {
+            margin: 5px;
+            padding: 8px 12px;
+        }
+        img {
+            width: 200px;
+            margin-top: 10px;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="title">Interactive DOM Manipulation using JavaScript & jQuery</h2>
+    <p class="info">JavaScript allows dynamic modification of webpage content.</p>
+    <p class="info">The DOM represents HTML elements as a tree structure.</p>
+    <div id="box">Dynamic Style Box</div>
+    <img id="myImage" src="https://via.placeholder.com/200" alt="Demo Image">
+    <br>
+    <button onclick="updateHeading()">Update Heading</button>
+    <button onclick="modifyStyles()">Modify Styles</button>
+    <button onclick="switchImage()">Switch Image</button>
+    <button onclick="addInformation()">Add Information</button>
+    <button onclick="removeBox()">Remove Box</button>
+    <br><br>
+    <form id="demoForm">
+        <input type="text" id="username" placeholder="Enter your full name">
+        <button type="button" id="getData">Retrieve Form Data</button>
+    </form>
+    <br>
+    <button id="jqButton">Apply jQuery Effects</button>
+    <footer>
+        © 2026 | Developed using JavaScript DOM & jQuery
+    </footer>
+    <script src="script1.js"></script>
+</body>
+</html>
